@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <script src="js/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="top">
+        <div class="lnb">
+          <div class="left">
+            <img src="img/header_taeguk_logo_.png" alt="" />
+            이 누리집은 대한민국 공식 전자정부 누리집입니다.
+          </div>
+          <div class="right">
+            <ul>
+              <li><i class="fa-regular fa-square-minus"></i></li>
+              <li><i class="fa-regular fa-square-plus"></i></li>
+            </ul>
+            <ul class="lang">
+              <li><a href="#">ENGLISH</a></li>
+              <li><a href="#">JAPANESE</a></li>
+              <li><a href="#">CHINESE</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="bottom">
+        <h1>
+          <a href="index.html"
+            ><img src="img/imgi_41_logo_kto_white.svg" alt=""
+          /></a>
+        </h1>
+        <nav class="pc">
+          <ul>
+            <li>
+              <a href="#">정보공개</a>
+              <div class="mega-menu">
+                <div class="menu-inner">
+                  <div class="menu-title">
+                    <h2>정보공개</h2>
+                  </div>
+
+                  <div class="menu-content">
+                    <div class="menu-col">
+                      <h3>정보공개제도</h3>
+                      <ul>
+                        <li><a href="#">제도안내</a></li>
+                        <li><a href="#">정보공개 청구</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">사업실명제</h3>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>ESG경영</h3>
+                      <ul>
+                        <li><a href="#">비전 및 전략체계</a></li>
+                        <li><a href="#">ESG경영지표</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">고객만족경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">고객서비스 내용</a></li>
+                        <li><a href="#">이행실적</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>윤리경영</h3>
+                      <ul>
+                        <li><a href="#">CEO 윤리메시지</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">윤리경영체계</a></li>
+                        <li><a href="#">주요 추진활동</a></li>
+                        <li><a href="#">윤리경영 소식</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>인권경영</h3>
+                      <ul>
+                        <li><a href="#">소개 및 구제절차</a></li>
+                        <li><a href="#">활동현황</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#">주요사업</a>
+              <div class="mega-menu">
+                <div class="menu-inner">
+                  <div class="menu-title">
+                    <h2>주요사업</h2>
+                  </div>
+
+                  <div class="menu-content">
+                    <div class="menu-col">
+                      <h3>경영공시</h3>
+                      <ul>
+                        <li><a href="#">기관공시</a></li>
+                        <li><a href="#">ALIO공시</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">안전경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">자료실</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>ESG경영</h3>
+                      <ul>
+                        <li><a href="#">비전 및 전략체계</a></li>
+                        <li><a href="#">ESG경영지표</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">고객만족경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">고객서비스 내용</a></li>
+                        <li><a href="#">이행실적</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>윤리경영</h3>
+                      <ul>
+                        <li><a href="#">CEO 윤리메시지</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">윤리경영체계</a></li>
+                        <li><a href="#">주요 추진활동</a></li>
+                        <li><a href="#">윤리경영 소식</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>인권경영</h3>
+                      <ul>
+                        <li><a href="#">소개 및 구제절차</a></li>
+                        <li><a href="#">활동현황</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#">알림마당</a>
+              <div class="mega-menu">
+                <div class="menu-inner">
+                  <div class="menu-title">
+                    <h2>알림마당</h2>
+                  </div>
+
+                  <div class="menu-content">
+                    <div class="menu-col">
+                      <h3>경영공시</h3>
+                      <ul>
+                        <li><a href="#">기관공시</a></li>
+                        <li><a href="#">ALIO공시</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">안전경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">자료실</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>ESG경영</h3>
+                      <ul>
+                        <li><a href="#">비전 및 전략체계</a></li>
+                        <li><a href="#">ESG경영지표</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">고객만족경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">고객서비스 내용</a></li>
+                        <li><a href="#">이행실적</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>윤리경영</h3>
+                      <ul>
+                        <li><a href="#">CEO 윤리메시지</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">윤리경영체계</a></li>
+                        <li><a href="#">주요 추진활동</a></li>
+                        <li><a href="#">윤리경영 소식</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>인권경영</h3>
+                      <ul>
+                        <li><a href="#">소개 및 구제절차</a></li>
+                        <li><a href="#">활동현황</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#">국민참여</a>
+              <div class="mega-menu">
+                <div class="menu-inner">
+                  <div class="menu-title">
+                    <h2>국민참여</h2>
+                  </div>
+
+                  <div class="menu-content">
+                    <div class="menu-col">
+                      <h3>경영공시</h3>
+                      <ul>
+                        <li><a href="#">기관공시</a></li>
+                        <li><a href="#">ALIO공시</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">안전경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">자료실</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>ESG경영</h3>
+                      <ul>
+                        <li><a href="#">비전 및 전략체계</a></li>
+                        <li><a href="#">ESG경영지표</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">고객만족경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">고객서비스 내용</a></li>
+                        <li><a href="#">이행실적</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>윤리경영</h3>
+                      <ul>
+                        <li><a href="#">CEO 윤리메시지</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">윤리경영체계</a></li>
+                        <li><a href="#">주요 추진활동</a></li>
+                        <li><a href="#">윤리경영 소식</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>인권경영</h3>
+                      <ul>
+                        <li><a href="#">소개 및 구제절차</a></li>
+                        <li><a href="#">활동현황</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#">KTO경영</a>
+              <div class="mega-menu">
+                <div class="menu-inner">
+                  <div class="menu-title">
+                    <h2>KTO경영</h2>
+                  </div>
+
+                  <div class="menu-content">
+                    <div class="menu-col">
+                      <h3>경영공시</h3>
+                      <ul>
+                        <li><a href="#">기관공시</a></li>
+                        <li><a href="#">ALIO공시</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">안전경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">자료실</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>ESG경영</h3>
+                      <ul>
+                        <li><a href="#">비전 및 전략체계</a></li>
+                        <li><a href="#">ESG경영지표</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">고객만족경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">고객서비스 내용</a></li>
+                        <li><a href="#">이행실적</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>윤리경영</h3>
+                      <ul>
+                        <li><a href="#">CEO 윤리메시지</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">윤리경영체계</a></li>
+                        <li><a href="#">주요 추진활동</a></li>
+                        <li><a href="#">윤리경영 소식</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>인권경영</h3>
+                      <ul>
+                        <li><a href="#">소개 및 구제절차</a></li>
+                        <li><a href="#">활동현황</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#">공사소개</a>
+              <div class="mega-menu">
+                <div class="menu-inner">
+                  <div class="menu-title">
+                    <h2>공사소개</h2>
+                  </div>
+
+                  <div class="menu-content">
+                    <div class="menu-col">
+                      <h3>경영공시</h3>
+                      <ul>
+                        <li><a href="#">기관공시</a></li>
+                        <li><a href="#">ALIO공시</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">안전경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">자료실</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>ESG경영</h3>
+                      <ul>
+                        <li><a href="#">비전 및 전략체계</a></li>
+                        <li><a href="#">ESG경영지표</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">고객만족경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">고객서비스 내용</a></li>
+                        <li><a href="#">이행실적</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>윤리경영</h3>
+                      <ul>
+                        <li><a href="#">CEO 윤리메시지</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">윤리경영체계</a></li>
+                        <li><a href="#">주요 추진활동</a></li>
+                        <li><a href="#">윤리경영 소식</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>인권경영</h3>
+                      <ul>
+                        <li><a href="#">소개 및 구제절차</a></li>
+                        <li><a href="#">활동현황</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#">채용정보</a>
+              <div class="mega-menu">
+                <div class="menu-inner">
+                  <div class="menu-title">
+                    <h2>채용정보</h2>
+                  </div>
+
+                  <div class="menu-content">
+                    <div class="menu-col">
+                      <h3>경영공시</h3>
+                      <ul>
+                        <li><a href="#">기관공시</a></li>
+                        <li><a href="#">ALIO공시</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">안전경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">자료실</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>ESG경영</h3>
+                      <ul>
+                        <li><a href="#">비전 및 전략체계</a></li>
+                        <li><a href="#">ESG경영지표</a></li>
+                      </ul>
+
+                      <h3 class="mt-20">고객만족경영</h3>
+                      <ul>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">고객서비스 내용</a></li>
+                        <li><a href="#">이행실적</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>윤리경영</h3>
+                      <ul>
+                        <li><a href="#">CEO 윤리메시지</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">윤리경영체계</a></li>
+                        <li><a href="#">주요 추진활동</a></li>
+                        <li><a href="#">윤리경영 소식</a></li>
+                      </ul>
+                    </div>
+
+                    <div class="menu-col">
+                      <h3>인권경영</h3>
+                      <ul>
+                        <li><a href="#">소개 및 구제절차</a></li>
+                        <li><a href="#">활동현황</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <ul class="search">
+          <li>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-solid fa-bars-staggered"></i></a>
+          </li>
+        </ul>
+      </div>
+    </header>
+    <div id="visual">
+      <ul class="bg">
+        <li class="bg1"></li>
+        <li class="bg2"></li>
+        <li class="bg3"></li>
+      </ul>
+      <div class="txt01">
+        <p class="txt01-1">
+          세계인을 한국으로<br />국민을 행복으로 이끄는 관광선도기관
+        </p>
+        <ul class="visual-menu">
+          <li class="on">국내여행정보</li>
+          <li>관광기업지원</li>
+          <li>관광데이터</li>
+        </ul>
+        <div class="line"></div>
+        <div class="sub-menu">
+          <ul class="on">
+            <li>
+              <a href="#">
+                <p>대한민국<br />구석구석</p>
+                <img src="img/imgi_2_main_tour_service01.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>VISITKOREA</p>
+                <img src="img/imgi_3_main_tour_service02.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>두루누비</p>
+                <img src="img/imgi_4_main_tour_service03.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>세이프<br />스테이</p>
+                <img src="img/imgi_5_main_tour_service04.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>열린 관광<br />모두의 여행</p>
+                <img src="img/imgi_6_main_tour_service05.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>오디</p>
+                <img src="img/imgi_7_main_tour_service06.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>고캠핑</p>
+                <img src="img/imgi_8_main_tour_service07.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>하이커<br />그라운드</p>
+                <img src="img/imgi_9_main_tour_service08.png" alt="" />
+              </a>
+            </li>
+          </ul>
+          <ul>
+            <li>
+              <a href="#">
+                <p>한국관광<br />산업포털</p>
+                <img src="img/imgi_10_main_tour_service09.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>관광기업<br />혁신바우처</p>
+                <img src="img/imgi_11_main_tour_service10.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>관광두레</p>
+                <img src="img/imgi_12_main_tour_service11.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>K-MICE</p>
+                <img src="img/imgi_13_main_tour_service12.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>근로자<br />휴가지원</p>
+                <img src="img/imgi_14_main_tour_service14.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>관광e배움터</p>
+                <img src="img/imgi_15_main_tour_service15.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>관광전문인력<br />포털</p>
+                <img src="img/imgi_16_main_tour_service16.png" alt="" />
+              </a>
+            </li>
+          </ul>
+          <ul>
+            <li>
+              <a href="#">
+                <p>데이터랩</p>
+                <img src="img/imgi_17_main_tour_service17.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>콘텐츠랩</p>
+                <img src="img/imgi_18_main_tour_service19.png" alt="" />
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <p>포토코리아</p>
+                <img src="img/imgi_19_main_tour_service21.png" alt="" />
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div id="container">
+      <section class="con1">
+        <div class="left">
+          <p>알림마당</p>
+          <h2>
+            <span>한국관광공사의<br /></span>
+            새로운 소식을 만나보세요
+          </h2>
+        </div>
+        <div class="right">
+          <ul>
+            <li>
+              <a href="#">
+                <div>
+                  <span>보도자료</span>
+                  <img src="img/imgi_46_btn_main_news_more.svg" alt="" />
+                </div>
+                <p class="title">
+                  한국관광 데이터랩, AI 해설사 도입해 데이터 문턱 낮췄다
+                </p>
+                <p class="txt">
+                  한국관광 데이터랩, AI 해설사 도입해 데이터 문턱 낮췄다- 지역별
+                  인기관광지와 관광 현황에 대한 전략적 인사이트까지 한눈에 --
+                  간편결제, 지역화폐 등 신규 데이터 도입, 관광소비 추이 현황
+                  제공 - 한국관광공사(사장 박성혁, 이하 ‘공사’)는 관광특화
+                  빅데이터 플랫폼 ‘한국관광 데이터랩’을 개편하고 신규 서비스를
+                  선보였다. 이번 개편은 인공지능(이하 ‘AI’) 기술과 신규 데이터를
+                  융합해 분석 범위를 확대하고, 지자체와 업계의 실무 활용도를
+                  높이는 데 중점을 두었다. 특히, 새롭게 도입된 AI 해설사 ‘AI
+                  See’는 방대한 데이터를 자체적으로 분석하여 사용자가 즉각적으로
+                  활용할 수 있는 ‘지식’ 형태로 제공한다. 단순한 통계 수치 제공을
+                  넘어 발생원인 추정 분석과 핵심 요약, 실전 전략 인사이트까지
+                  통합적으로 설명한다. 공사는 시범 운영을 거쳐 사용자 피드백을
+                  수렴한 후 적용 메뉴를 순차적으로 확대할 계획이다. 신규 데이터
+                  확충을 통해 더욱 정교한 마케팅도 지원한다. 최근 이용이 증가한
+                  지역화폐 및 간편결제 데이터를 통해 내국인 지역별 관광 소비
+                  추이와 외국인의 국적별·지역별 소비 비중, 관광업종별 분포를
+                  상세히 파악할 수 있도록 했다. 또한, 이동통신 및 신용카드
+                  데이터를 ‘성·연령대’로 세분화해 방문자 특성과 소비 증감 추이를
+                  밀도 있게 분석할 수 있다. 기존 핵심 서비스의 기능은 한층
+                  고도화됐다. 행사·축제 분석 서비스에는 비교 기간 설정 및 경제적
+                  파급효과 분석 기능이 추가됐다. 이용자는 축제 전후의 방문자
+                  수와 소비액 변화를 대조해 명확한 축제 효과를 확인할 수 있다.
+                  아울러 전체 소비 특성에 따른 경제적 파급효과도 산출할 수 있어
+                  지자체
+                </p>
+                <p class="date">2026-02-24</p>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <div>
+                  <span>보도자료</span>
+                  <img src="img/imgi_46_btn_main_news_more.svg" alt="" />
+                </div>
+                <p class="title">
+                  관광 스타트업과 대·중견기업 ‘협업’ 으로 관광산업 혁신 이끈다
+                </p>
+                <p class="txt">
+                  관광 스타트업과 대·중견기업 ‘협업’ 으로 관광산업 혁신 이끈다-
+                  한국관광공사, ‘2026 관광 오픈이노베이션 사업’ 참여 스타트업
+                  모집(2.19~3.20) -- 일반형·AI 특화형 선발, 기업당 실증화 자금
+                  최대 2억 원 등 전폭 지원 - 문화체육관광부와 한국관광공사(이하
+                  ‘공사’)는 오는 3월 20일까지 ‘2026 관광 오픈이노베이션 사업’
+                  공모를 통해 대·중견기업과 협업할 관광 스타트업을 모집한다.
+                  ‘관광 오픈이노베이션’은 혁신 기술을 보유한 스타트업과 관광
+                  분야 사업 확장 수요가 있는 대·중견기업을 연결해 협업을 돕는
+                  사업이다. 공사는 수요기업의 노하우와 스타트업의 아이디어를
+                  결합해 산업 전반의 혁신을 이끌고, 유망 기업의 성장을 지원하기
+                  위해 이번 사업을 마련했다. 모집분야는 ‘일반형’과 ‘AI 특화형’
+                  2가지로 나뉘며, 총 22개 내외의 기업을 선발한다. 창업 7년 이내
+                  관광 관련 혁신 사업 아이템을 보유한 기업이라면 지원할 수 있다.
+                  일반형에는 CJ ENM, GS리테일, 놀유니버스, 비바리퍼블리카(토스),
+                  아모레퍼시픽, 현대홈쇼핑 등 6개 수요기업이 참여한다. 초개인화
+                  여행 최적화, K-콘텐츠 서비스, 로컬 인프라 거점 기반 협업 등
+                  과제별로 최대 2개의 스타트업을 매칭해 공동으로 과제를
+                  수행한다. 신설된 ‘AI 특화형’은 관광산업의 AX(AI 전환)를 이끌
+                  기술기업 발굴에 집중한다. 신한금융그룹(신한퓨처스랩),
+                  아주그룹, 카카오모빌리티, 폴라리스오피스, 호반그룹 등 5개
+                  기업이 함께하며, 초개인화 이동 솔루션, AI 스마트 관광 솔루션,
+                  피지컬 AI 활용 혁신 서비스 등을 주제로 실증 과제를 해결한다.
+                  선정된 기업에는 분야에 따라 5천만 원에서 최대 2억 원의
+                  실증화(PoC) 자금과 함께 기업간
+                </p>
+                <p class="date">2026-02-19</p>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <div>
+                  <span>보도자료</span>
+                  <img src="img/imgi_46_btn_main_news_more.svg" alt="" />
+                </div>
+                <p class="title">
+                  한국관광공사, 청소년 1만 1천 명 교육여행 지원
+                </p>
+                <p class="txt">
+                  한국관광공사, 청소년 1만 1천 명 교육여행 지원 - ‘2026 청소년
+                  교육여행 지원’사업 참여 학교 모집(2.13~3.27) -- 초·중·고교
+                  당일여행 4만 5천 원, 특수학교 숙박여행 최대 20만 원 등 맞춤형
+                  지원 - 문화체육관광부와 한국관광공사(이하 ‘공사’)는 오는 2월
+                  13일부터 3월 27일까지 ‘2026 청소년 교육여행 지원’ 사업에
+                  참여할 학교를 모집한다. 이번 사업은 청소년들의 여행 기회를
+                  확대하고, 현장 체험학습을 활성화하기 위해 기획된 것으로,
+                  공사는 최대 1만 1천 명의 학생과 교사에게 여행을 지원한다. 일반
+                  학교 대상 ‘교과 연계형’과 특수학교 대상 ‘문화관광 체험형’ 두
+                  분야로 나누어 진행된다. 교과 연계형은 전국 초(4학년
+                  이상)·중·고교생 9,000명이 대상이다. 선정된 학교는 1인당 4만
+                  5천 원 내외의 경비를 지원받아 11월까지 현장 체험학습을
+                  운영하면 된다. 지원금은 입장료, 체험비, 임차료 등 학교별
+                  수요에 맞춰 자율적으로 활용할 수 있다. 장애 청소년을 위한
+                  문화관광 체험형은 전국 특수학교(학급) 9세부터 24세까지의
+                  학생과 교사 2,000명을 대상으로 한다. 학생들의 이동 편의를
+                  고려해 인솔자 기준을 완화하고 1인당 지원 규모를 당일 6만 원,
+                  1박 2일 최대 20만 원 내외로 확대해 안전하고 편안한 여행 환경을
+                  조성할 방침이다. 참여 신청은 학교 또는 학급 단위로 가능하며,
+                  자세한 내용은 열린관광 모두의 여행
+                  누리집(access.visitkorea.or.kr)에서 확인할 수 있다. 참가 학교
+                  선정은 유형별·지역별 선착순으로 진행되므로 조기에 마감될 수
+                  있다. 열린관광콘텐츠팀 문지영 팀장은 “이번 사업이 청소년
+                  시기에 꼭 필요한 여행의 가치를 되찾고 교육여행이 다시
+                  활성화되는 계기가 되길 바란다”며
+                </p>
+                <p class="date">2026-02-13</p>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <img
+                  src="img/imgi_25_0417145856557-f53343a9a7464c4aaa6760f304a7e5f7.png"
+                  alt=""
+                />
+              </a>
+            </li>
+          </ul>
+          <div class="play">
+            <img src="img/btn_slide_prev_off.svg" alt="" />
+            <p><span>01</span> / 01</p>
+            <img src="img/imgi_48_slide_btn_pause.svg" alt="" />
+            <img src="img/imgi_49_btn_slide_next_off.svg" alt="" />
+          </div>
+        </div>
+      </section>
+      <section class="con2">
+        <div>
+          <p class="tit">주요사업</p>
+          <h2>
+            국가경제 발전과 국민복지 증진을 위해<br />다양한 사업을 추진합니다
+          </h2>
+        </div>
+        <ul>
+          <li class="on">
+            <div class="txt02">
+              <h3>국제관광지원</h3>
+              <p>
+                인바운드 미래성장으로 세계인이 찾는 관광대국 실현을 위해
+                노력합니다.
+              </p>
+              <div class="bg">
+                <a href="#"
+                  ><img src="img/imgi_50_slide_btn_go_arw.svg" alt=""
+                /></a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="txt02">
+              <h3 class="text">국민관광지원</h3>
+              <p>
+                국내여행활성화를 통한 국민의 삶의 질 향상 및 지역경제 발전을
+                위해 노력합니다.
+              </p>
+
+              <div class="bg">
+                <a href="#"
+                  ><img src="img/imgi_50_slide_btn_go_arw.svg" alt=""
+                /></a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="txt02">
+              <h3 class="text">관광산업지원</h3>
+              <p>
+                관광 생태계의 혁신과 성장을 지원함으로써 관광산업의 발전을 위해
+                노력합니다.
+              </p>
+              <div class="bg">
+                <a href="#"
+                  ><img src="img/imgi_50_slide_btn_go_arw.svg" alt=""
+                /></a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="txt02">
+              <h3 class="text">관광콘텐츠육성</h3>
+              <p>
+                다양하고 매력적인 관광콘텐츠 발굴과 육성을 통한 행복한 한국관광
+                실현을 위해 노력합니다.
+              </p>
+              <div class="bg">
+                <a href="#"
+                  ><img src="img/imgi_50_slide_btn_go_arw.svg" alt=""
+                /></a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="con3">
+        <div class="wrap">
+          <div class="left">
+            <div>
+              <p>공사 참여</p>
+              <h2>국민에게 신뢰받는<br />관광 선도기관</h2>
+            </div>
+            <div>
+              <a href="#">인사말<i class="fa-solid fa-arrow-right"></i></a>
+              <a href="#"
+                >조직도/직원검색<i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <ul class="right">
+            <li class="big">
+              <a href="#">
+                <h2>
+                  윤리·인권 경영 <br />
+                  클린 케이티오<span>(Clean KTO)</span>
+                </h2>
+                <p>
+                  관광산업의 Total Service Provider로써 한국관광의 새로운 성장을
+                  구현하고 있습니다.
+                </p>
+                <ul>
+                  <li>
+                    <a href="#">윤리 경영 <i class="arrow">→</i></a>
+                  </li>
+                  <li>
+                    <a href="#">인권 경영 <i class="arrow">→</i></a>
+                  </li>
+                </ul>
+              </a>
+            </li>
+
+            <li class="big">
+              <a href="#">
+                <h2>KTO ESG경영</h2>
+                <p>
+                  한국관광공사는 ESG경영을 통해 지속가능관광을 구현하겠습니다.
+                </p>
+                <ul class="line">
+                  <li>
+                    <a href="#">비전 및 전략체계 <i class="arrow">→</i></a>
+                  </li>
+                  <li>
+                    <a href="#">ESG경영지표 <i class="arrow">→</i></a>
+                  </li>
+                </ul>
+              </a>
+            </li>
+
+            <li class="small">
+              <a href="#">
+                <p>똑똑한<br />문의</p>
+                <img src="img/icon_main_organ_conversation.svg" alt="" />
+              </a>
+            </li>
+            <li class="small">
+              <a href="#">
+                <p>똑똑한<br />제안</p>
+                <img src="img/icon_main_organ_feather.svg" alt="" />
+              </a>
+            </li>
+            <li class="small">
+              <a href="#">
+                <p>관광불편<br />신고</p>
+                <img src="img/icon_main_organ_alert.svg" alt="" />
+              </a>
+            </li>
+            <li class="small">
+              <a href="#">
+                <p>관광정보<br />등록/수정</p>
+                <img src="img/icon_main_organ_edit.svg" alt="" />
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="con4">
+        <div>
+          <ul class="one">
+            <li><img src="img/imgi_52_related_site_monitor.svg" alt="" /></li>
+            <li>관련사이트</li>
+          </ul>
+          <ul class="two">
+            <li>
+              <a href="#">NIS국정원</a>
+            </li>
+            <li>
+              <a href="#">알리오플러스</a>
+            </li>
+            <li>
+              <a href="#">청렴포털</a>
+            </li>
+            <li>
+              <a href="#">안전신문고</a>
+            </li>
+            <li>
+              <a href="#">청탁금지법 통합검색</a>
+            </li>
+            <li>
+              <a href="#">채용비리 통합신고센터</a>
+            </li>
+            <li>
+              <a href="#">정부24</a>
+            </li>
+            <li>
+              <a href="#">문화포털</a>
+            </li>
+            <li>
+              <a href="#">문화가 있는 날</a>
+            </li>
+            <li>
+              <a href="#">중소기업기술마켓</a>
+            </li>
+          </ul>
+          <ul class="three">
+            <li><img src="img/imgi_47_btn_slide_prev.svg" alt="" /></li>
+            <li><img src="img/imgi_48_slide_btn_pause.svg" alt="" /></li>
+            <li><img src="img/imgi_49_btn_slide_next_off.svg" alt="" /></li>
+          </ul>
+        </div>
+      </section>
+
+      <footer>
+        <div class="wrap">
+          <div class="left">
+            <div class="top">
+              <img src="img/imgi_30_logo_kto.svg" alt="" />
+              <ul>
+                <li><a href="#">개인정보처리방침</a></li>
+                <li><a href="#">저작권 보호정책</a></li>
+                <li><a href="#">영상정보처리기기 운영관리방침</a></li>
+                <li><a href="#">전자우편 무단수집거부</a></li>
+              </ul>
+            </div>
+            <div class="bottom">
+              <p>
+                <span>한국관광공사</span> 26464 강원특별자치도 원주시 세계로 10
+                한국관광공사 | 사장 : 박성혁 | TEL : 033-738-3000 |
+                통신판매업신고 : 제2022-강원원주-0381호<br />
+                Copyright © 한국관광공사. All rights reserved.
+              </p>
+            </div>
+          </div>
+          <div class="right">
+            <div>
+              <p>Family Site</p>
+              <img src="img/imgi_56_footer_familyselect.png" alt="" />
+            </div>
+            <img class="green" src="img/imgi_31_img_acc.svg " alt="" />
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
